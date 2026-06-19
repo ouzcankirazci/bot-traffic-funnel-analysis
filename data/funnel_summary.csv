@@ -1,0 +1,13 @@
+funnel_cohort,stage_key,stage_name,sessions,pct_of_top,step_conversion_pct,drop_off_pct
+all_traffic,stage_1_session,Session,1986,100.0,100.0,0.0
+all_traffic,stage_2_engaged_visit,Engaged Visit,1973,99.35,99.35,0.65
+all_traffic,stage_3_qualified_interest,Qualified Interest,1345,67.72,68.17,31.83
+all_traffic,stage_4_conversion,Conversion,298,15.01,22.16,77.84
+human_only,stage_1_session,Session,845,100.0,100.0,0.0
+human_only,stage_2_engaged_visit,Engaged Visit,843,99.76,99.76,0.24
+human_only,stage_3_qualified_interest,Qualified Interest,687,81.3,81.49,18.51
+human_only,stage_4_conversion,Conversion,257,30.41,37.41,62.59
+bot_only,stage_1_session,Session,1141,100.0,100.0,0.0
+bot_only,stage_2_engaged_visit,Engaged Visit,1130,99.04,99.04,0.96
+bot_only,stage_3_qualified_interest,Qualified Interest,658,57.67,58.23,41.77
+bot_only,stage_4_conversion,Conversion,41,3.59,6.23,93.77

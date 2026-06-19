@@ -1,0 +1,14 @@
+{
+  "total_sessions": 1986,
+  "bot_sessions": 1141,
+  "human_sessions": 845,
+  "bot_share_pct": 57.5,
+  "all_traffic_conversion_pct": 15.01,
+  "human_only_conversion_pct": 30.41,
+  "bot_only_conversion_pct": 3.59,
+  "conversion_gap_pp": 15.41,
+  "direct_bot_share_pct": 80.9,
+  "worst_dropoff_all": "Conversion",
+  "worst_dropoff_human": "Conversion",
+  "bot_threshold": 3
+}
