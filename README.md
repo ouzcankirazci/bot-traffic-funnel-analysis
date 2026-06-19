@@ -234,7 +234,6 @@ bot-traffic-funnel-analysis/
 ├── src/
 ├── sql/
 ├── outputs/
-└── docs/
 ```
 
 ---
@@ -244,14 +243,13 @@ bot-traffic-funnel-analysis/
 **30-second pitch:**  
 *"I built a marketing analytics case study on invalid traffic distortion. Using transparent engagement-based scoring calibrated to CNET's 57.4% bot-traffic benchmark, I found 57.5% of sessions were likely invalid — with 80.9% of Direct traffic flagged. After filtering, human-only conversion was 30.4% compared with 15.0% raw conversion, a 15.4-point gap that would change budget decisions."*
 
-See `docs/interview_guide.md` for full Q&A prep.
 
 ---
 
 ## Author
 
-[Your Name] — Marketing Analytics / Data Analyst Portfolio  
-[LinkedIn](https://linkedin.com/in/yourprofile) · [GitHub](https://github.com/yourusername)
+Oguzcan Kirazci — Marketing Analytics / Data Analyst Portfolio  
+[LinkedIn](https://linkedin.com/in/oguzcankirazci) · [GitHub](https://github.com/ouzcankirazci)
 
 ---
 
