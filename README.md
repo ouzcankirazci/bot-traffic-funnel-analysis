@@ -243,6 +243,14 @@ bot-traffic-funnel-analysis/
 **30-second pitch:**  
 *"I built a marketing analytics case study on invalid traffic distortion. Using transparent engagement-based scoring calibrated to CNET's 57.4% bot-traffic benchmark, I found 57.5% of sessions were likely invalid — with 80.9% of Direct traffic flagged. After filtering, human-only conversion was 30.4% compared with 15.0% raw conversion, a 15.4-point gap that would change budget decisions."*
 
+## Data Source and License
+
+This project uses the public Kaggle dataset **Website Traffic Dataset** by Anthony Therrien.
+
+Source: https://www.kaggle.com/datasets/anthonytherrien/website-traffic
+
+The raw dataset is not redistributed in this repository. To reproduce the analysis, download the dataset from Kaggle and save it as `data/raw_dataset.csv`.
+
 
 ---
 
